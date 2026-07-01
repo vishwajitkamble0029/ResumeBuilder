@@ -34,7 +34,7 @@ Vanilla JavaScript – Resume logic and dynamic content handling
 
 ------------
 
-**How to Run the Project**
+How to Run the Project
 
 Clone the repository:
 git clone https://github.com/your-username/resume-builder.git

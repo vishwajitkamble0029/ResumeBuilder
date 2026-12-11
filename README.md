@@ -1,5 +1,3 @@
-﻿# ResumeBuilder
-
 📌 Project Overview
 
 The Resume Builder is a web-based application that allows users to create a professional resume easily by filling out a simple form. The project is built using Vanilla JavaScript, along with HTML and CSS, without using any external frameworks or libraries.
@@ -37,7 +35,7 @@ Vanilla JavaScript – Resume logic and dynamic content handling
 How to Run the Project
 
 Clone the repository:
-git clone https://github.com/your-username/resume-builder.git
+**git clone https://github.com/your-username/resume-builder.git**
 
 
 1.  Open the project folder.
